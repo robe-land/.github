@@ -18,6 +18,11 @@
     "commands": []
   },
   "required_ci": ["publication-verify"],
+  "branch_protection": {
+    "branches": {
+      "main": ["publication-verify"]
+    }
+  },
   "required_review": false,
   "special_authorization": []
 }
