@@ -43,6 +43,111 @@
         "copyright": "Robe Engineering contributors",
         "notice_path": "skills/specification-authoring/LICENSE"
       }
+    },
+    {
+      "id": "principal-software-engineer",
+      "type": "agent",
+      "version": "1.0.0",
+      "tag": "principal-software-engineer-v1.0.0",
+      "path": "agents/principal-software-engineer.agent.md",
+      "status": "published",
+      "canonical_source": {
+        "repository": "robe-land/robe-engineer",
+        "revision": "fb0ec434bffede5ed41459c56d50ce87b2c42c51",
+        "path": "agents/adopted/principal-software-engineer.agent.md",
+        "blob": "166978d23fa2fd2c268dc96f7b87f9c636fa1b4d"
+      },
+      "provenance": "Focused adaptation of github/awesome-copilot/agents/principal-software-engineer.agent.md at commit 93fc8b9ee3ef56b9b5e7261e6ce92d314cb2c1cf; attribution is preserved in agents/ENGINEERING-RESOURCES-ATTRIBUTION.md. The adoption evaluation is robe-land/robe-engineer/evaluations/software-engineering-resources.md at the canonical revision.",
+      "license": {
+        "spdx_id": "MIT",
+        "copyright": "GitHub, Inc.",
+        "notice_path": "agents/ENGINEERING-RESOURCES-LICENSE",
+        "upstream": "https://github.com/github/awesome-copilot/blob/93fc8b9ee3ef56b9b5e7261e6ce92d314cb2c1cf/agents/principal-software-engineer.agent.md"
+      }
+    },
+    {
+      "id": "software-engineer",
+      "type": "agent",
+      "version": "1.0.0",
+      "tag": "software-engineer-v1.0.0",
+      "path": "agents/software-engineer.agent.md",
+      "status": "published",
+      "canonical_source": {
+        "repository": "robe-land/robe-engineer",
+        "revision": "fb0ec434bffede5ed41459c56d50ce87b2c42c51",
+        "path": "agents/adopted/software-engineer.agent.md",
+        "blob": "ffaa0b1b55604fc4c3ae4385932ec52ba3d746b5"
+      },
+      "provenance": "Focused adaptation of github/awesome-copilot/agents/software-engineer-agent-v1.agent.md at commit 93fc8b9ee3ef56b9b5e7261e6ce92d314cb2c1cf; attribution is preserved in agents/ENGINEERING-RESOURCES-ATTRIBUTION.md. The adoption evaluation is robe-land/robe-engineer/evaluations/software-engineering-resources.md at the canonical revision.",
+      "license": {
+        "spdx_id": "MIT",
+        "copyright": "GitHub, Inc.",
+        "notice_path": "agents/ENGINEERING-RESOURCES-LICENSE",
+        "upstream": "https://github.com/github/awesome-copilot/blob/93fc8b9ee3ef56b9b5e7261e6ce92d314cb2c1cf/agents/software-engineer-agent-v1.agent.md"
+      }
+    },
+    {
+      "id": "engineering-review",
+      "type": "skill",
+      "version": "1.0.0",
+      "tag": "engineering-review-v1.0.0",
+      "path": "skills/engineering-review/SKILL.md",
+      "status": "published",
+      "canonical_source": {
+        "repository": "robe-land/robe-engineer",
+        "revision": "fb0ec434bffede5ed41459c56d50ce87b2c42c51",
+        "path": "skills/adopted/engineering-review/SKILL.md",
+        "blob": "0a428430d9f9b15803f600c0a1a2559c1f773489"
+      },
+      "provenance": "Extracted and consolidated from the archived Principal Software Engineer and Software Engineer Agent v1 profiles at github/awesome-copilot commit 93fc8b9ee3ef56b9b5e7261e6ce92d314cb2c1cf; attribution is preserved in skills/engineering-review/ATTRIBUTION.md. The adoption evaluation is robe-land/robe-engineer/evaluations/software-engineering-resources.md at the canonical revision.",
+      "license": {
+        "spdx_id": "MIT",
+        "copyright": "GitHub, Inc.",
+        "notice_path": "skills/engineering-review/LICENSE",
+        "upstream": "https://github.com/github/awesome-copilot/tree/93fc8b9ee3ef56b9b5e7261e6ce92d314cb2c1cf/agents"
+      }
+    },
+    {
+      "id": "test-strategy",
+      "type": "skill",
+      "version": "1.0.0",
+      "tag": "test-strategy-v1.0.0",
+      "path": "skills/test-strategy/SKILL.md",
+      "status": "published",
+      "canonical_source": {
+        "repository": "robe-land/robe-engineer",
+        "revision": "fb0ec434bffede5ed41459c56d50ce87b2c42c51",
+        "path": "skills/adopted/test-strategy/SKILL.md",
+        "blob": "0a7ac2ff4c9cbaa5cc41fea0dcbafdc379aaa3c6"
+      },
+      "provenance": "Extracted and consolidated from the archived Principal Software Engineer and Software Engineer Agent v1 profiles at github/awesome-copilot commit 93fc8b9ee3ef56b9b5e7261e6ce92d314cb2c1cf; attribution is preserved in skills/test-strategy/ATTRIBUTION.md. The adoption evaluation is robe-land/robe-engineer/evaluations/software-engineering-resources.md at the canonical revision.",
+      "license": {
+        "spdx_id": "MIT",
+        "copyright": "GitHub, Inc.",
+        "notice_path": "skills/test-strategy/LICENSE",
+        "upstream": "https://github.com/github/awesome-copilot/tree/93fc8b9ee3ef56b9b5e7261e6ce92d314cb2c1cf/agents"
+      }
+    },
+    {
+      "id": "technical-debt-assessment",
+      "type": "skill",
+      "version": "1.0.0",
+      "tag": "technical-debt-assessment-v1.0.0",
+      "path": "skills/technical-debt-assessment/SKILL.md",
+      "status": "published",
+      "canonical_source": {
+        "repository": "robe-land/robe-engineer",
+        "revision": "fb0ec434bffede5ed41459c56d50ce87b2c42c51",
+        "path": "skills/adopted/technical-debt-assessment/SKILL.md",
+        "blob": "6a6390cc5ff7f296a601f3d0976d025e1dbf3657"
+      },
+      "provenance": "Extracted and consolidated from the archived Principal Software Engineer and Software Engineer Agent v1 profiles at github/awesome-copilot commit 93fc8b9ee3ef56b9b5e7261e6ce92d314cb2c1cf; attribution is preserved in skills/technical-debt-assessment/ATTRIBUTION.md. The adoption evaluation is robe-land/robe-engineer/evaluations/software-engineering-resources.md at the canonical revision.",
+      "license": {
+        "spdx_id": "MIT",
+        "copyright": "GitHub, Inc.",
+        "notice_path": "skills/technical-debt-assessment/LICENSE",
+        "upstream": "https://github.com/github/awesome-copilot/tree/93fc8b9ee3ef56b9b5e7261e6ce92d314cb2c1cf/agents"
+      }
     }
   ]
 }
