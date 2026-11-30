@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 48 48" role="img" aria-labelledby="title">
+  <title id="title">Engineering enablement</title>
+  <g fill="none" stroke="#64748B" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5">
+    <rect x="6" y="8" width="36" height="32" rx="4"/>
+    <path d="M6 17h36m-26 7 6 5-6 5m12 0h8"/>
+  </g>
+</svg>

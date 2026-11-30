@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 48 48" role="img" aria-labelledby="title">
+  <title id="title">Applications</title>
+  <g fill="none" stroke="#6366F1" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5">
+    <rect x="6" y="8" width="36" height="32" rx="4"/>
+    <path d="M6 17h36"/>
+    <circle cx="12" cy="12.5" r=".75" fill="#6366F1" stroke="none"/>
+    <circle cx="16" cy="12.5" r=".75" fill="#6366F1" stroke="none"/>
+    <rect x="12" y="23" width="9" height="10" rx="1.5"/>
+    <path d="M27 24h9m-9 5h9m-9 5h6"/>
+  </g>
+</svg>
