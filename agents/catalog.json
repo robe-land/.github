@@ -148,6 +148,44 @@
         "notice_path": "skills/technical-debt-assessment/LICENSE",
         "upstream": "https://github.com/github/awesome-copilot/tree/93fc8b9ee3ef56b9b5e7261e6ce92d314cb2c1cf/agents"
       }
+    },
+    {
+      "id": "relational-database-design",
+      "type": "skill",
+      "version": "1.0.0",
+      "tag": "relational-database-design-v1.0.0",
+      "path": "skills/relational-database-design/SKILL.md",
+      "status": "published",
+      "canonical_source": {
+        "repository": "robe-land/robe-engineer",
+        "revision": "4a6f4283b7628c719b621e967c2b96b4245c1bf4",
+        "path": "skills/adopted/relational-database-design/SKILL.md",
+        "blob": "377c06e50e1793303aef44b564e7cf3010734f2b",
+        "companion_files": [
+          {
+            "path": "skills/adopted/relational-database-design/templates/conceptual-data-model.md",
+            "blob": "343468e4dec3f0ff3e4a008d7a4c9fa17a725d06"
+          },
+          {
+            "path": "skills/adopted/relational-database-design/templates/logical-erd.md",
+            "blob": "c372848dc333a3c8509d1e32408fc9c5d0afbdb5"
+          },
+          {
+            "path": "skills/adopted/relational-database-design/templates/physical-erd.md",
+            "blob": "d144f4146569b864c9ef76064ecc27f0c3fe743c"
+          },
+          {
+            "path": "skills/adopted/relational-database-design/templates/data-dictionary.md",
+            "blob": "3f320f7eb27c3a5811b2ec3e597c0ef31f8486e6"
+          }
+        ]
+      },
+      "provenance": "Independently authored from approved requirements; the published skill and four companion templates match the canonical files, with license: MIT added to skill frontmatter. The canonical ADR remains in robe-land/robe-engineer and is linked by its GitHub URL.",
+      "license": {
+        "spdx_id": "MIT",
+        "copyright": "Robe Engineering contributors",
+        "notice_path": "skills/relational-database-design/LICENSE"
+      }
     }
   ]
 }
