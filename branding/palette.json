@@ -1,0 +1,39 @@
+{
+  "name": "Robe Land",
+  "colors": [
+    {
+      "name": "Midnight",
+      "hex": "#0F172A",
+      "role": "Primary dark background"
+    },
+    {
+      "name": "Cloud White",
+      "hex": "#F8FAFC",
+      "role": "Light background and reversed text"
+    },
+    {
+      "name": "Application Indigo",
+      "hex": "#6366F1",
+      "role": "Application architecture category"
+    },
+    {
+      "name": "Service Teal",
+      "hex": "#0D9488",
+      "role": "Service architecture category"
+    },
+    {
+      "name": "Platform Amber",
+      "hex": "#D97706",
+      "role": "Platform architecture category"
+    },
+    {
+      "name": "Engineering Slate",
+      "hex": "#64748B",
+      "role": "Engineering architecture category and Ferris wheel structure"
+    }
+  ],
+  "passengerCabins": {
+    "count": 8,
+    "assignment": "Two cabins per architecture category; clockwise from the top: application, service, platform, engineering, then repeat."
+  }
+}
