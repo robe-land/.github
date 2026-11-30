@@ -14,6 +14,8 @@ applications (indigo), services (teal), platforms (amber), and engineering
 - `organization-banner.svg` — 1600 × 560 px banner with the organization
   name and message.
 - `palette.json` — machine-readable color names, values, and roles.
+- `icons/` — original category icons in a consistent, Lucide-inspired line
+  style, colored with the corresponding category accent.
 
 ## Use
 
@@ -31,5 +33,5 @@ applications (indigo), services (teal), platforms (amber), and engineering
   license notice.
 
 The banner artwork is an SVG with live text and does not embed or require a
-third-party font. The Ferris wheel and banner artwork are original Robe Land
-assets.
+third-party font. The Ferris wheel, banner, and category icons are original
+Robe Land assets; no third-party icon artwork is included.
