@@ -27,6 +27,8 @@ publications.
 
 ## Repository navigation
 
+- [Robe Land ecosystem strategy](docs/robe-land-ecosystem-strategy.md) —
+  authoritative portfolio direction and current commitments.
 - [Published agents](agents/) and [published skills](skills/) — organization
   resources available to contributors.
 - [Publication catalog](agents/catalog.json) — resource versions, canonical
